@@ -15,7 +15,7 @@ Once the optimal allocation is identified, the engine generates a recommendation
 
 The optimal portfolio is determined by solving the following objective function:
 
-$$
+$
 \boxed{
 \max_{\mathbf{w}}
 \left[
@@ -32,7 +32,7 @@ $$
 \sum_i w_i = 1 \\
 0 \leq w_i \leq C_i
 \end{cases}
-$$
+$
 
 Where:
 
