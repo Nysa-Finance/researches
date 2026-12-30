@@ -1,5 +1,3 @@
-# Introduction
-
 # Lending Vault Optimizer
 
 This folder contains the research and documentation related to the **Lending Vault Optimizer**, a quantitative and algorithmic engine developed by the Nysa Finance team.
@@ -17,7 +15,7 @@ Once the optimal allocation is identified, the engine generates a recommendation
 
 The optimal portfolio is determined by solving the following objective function:
 
-\[
+$$
 \boxed{
 \max_{\mathbf{w}}
 \left[
@@ -25,24 +23,23 @@ The optimal portfolio is determined by solving the following objective function:
 -
 \lambda \sum_i w_i P(L_{i,t+24h} \leq 0)
 \right]
-}
-\]
+$$
 
 Subject to:
 
-\[
+$$
 \begin{cases}
 \sum_i w_i = 1 \\
 0 \leq w_i \leq C_i
 \end{cases}
-\]
+$$
 
 Where:
 
-- \(w_i\): Allocation weight assigned to the reserve.
-- \(C_i\): Maximum allocation cap for the reserve.
-- \(\lambda\): Liquidity risk penalty coefficient.
-- \(P(L_{i,t+24h} \leq 0)\): Represents the probability that, over the following 24 hours, the available withdrawable liquidity of the reserve falls below the 70% threshold.
+- $w_i$: Allocation weight assigned to the reserve.
+- $C_i$: Maximum allocation cap for the reserve.
+- $\lambda$: Liquidity risk penalty coefficient.
+- $P(L_{i,t+24h} \leq 0)$: Represents the probability that, over the following 24 hours, the available withdrawable liquidity of the reserve falls below the 70% threshold.
 
 ### Additional Hard Constraints
 
